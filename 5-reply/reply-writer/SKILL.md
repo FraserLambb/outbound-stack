@@ -7,7 +7,7 @@ description: Write the reply to a prospect who answered a cold email, so it read
 
 A positive reply is the most expensive thing a cold email programme makes, and most of them
 are lost after it arrives. In our own numbers, 166 positive replies over six weeks produced
-33 bookings (20%), mostly because replies went cold, not because people said no. This skill
+33 bookings (20%), and 40 of those replies had gone a week with nobody touching them. This skill
 is for the first reply and every reply after it until a call is booked.
 
 The job of every reply is one thing: a booked call. Everything else serves that.
