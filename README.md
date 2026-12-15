@@ -1,6 +1,6 @@
 # The Outbound Stack
 
-**61 Claude Code skills for cold email, from finding the list to booking the call.**
+**62 Claude Code skills for cold email, from finding the list to booking the call.**
 
 Install the lot, or take the one stage you're stuck on.
 
@@ -22,7 +22,8 @@ Install the lot, or take the one stage you're stuck on.
 |---|---|
 | [cold-email-starter-kit](0-start/cold-email-starter-kit) | Zero to a launched campaign: domains, inboxes, list, copy, enrichment, sending. |
 | [cold-email-kickoff](0-start/cold-email-kickoff) | The start-here guide: checks what you have set up, then runs the right skills in order. |
-| [icp-onboarding](0-start/icp-onboarding) | Interviews you about your business, ICP, offer and filters before anything is built. |
+| [icp-from-won-deals](0-start/icp-from-won-deals) | Builds the ICP from the deals you already closed, as five filterable parts, then proves it by scoring those deals back against it with the outcome hidden. |
+| [icp-onboarding](0-start/icp-onboarding) | Interviews you about your business, ICP, offer and filters before anything is built. For when there are no closed deals yet. |
 
 ## 1. Find
 
@@ -135,7 +136,8 @@ Then start Claude Code and ask for what you want ("build the offer for this segm
 
 ## The order we run it in
 
-1. `/icp-onboarding`, then `/gtm-strategy` and a list builder to find the people.
+1. `/icp-from-won-deals` if you have closed deals, `/icp-onboarding` if you don't. Then
+   `/gtm-strategy` and a list builder to find the people.
 2. `/email-waterfall` to get emails you can send to.
 3. `/cold-offer`, then `/campaign-copywriting`, then `/spam-word-checker`.
 4. `/campaign-launch-check`, with `/inbox-estate` keeping the senders healthy.

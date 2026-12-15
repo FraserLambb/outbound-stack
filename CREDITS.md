@@ -29,4 +29,5 @@ Adapted from it: prospecting, cold-email, sales-enablement.
 ## Outbase Pro
 
 Written by us: gtm-strategy, email-waterfall, cold-offer, campaign-copywriting,
-spam-word-checker, campaign-launch-check, inbox-estate, reply-writer, follow-up-ladder.
+spam-word-checker, campaign-launch-check, inbox-estate, reply-writer, follow-up-ladder,
+icp-from-won-deals.
