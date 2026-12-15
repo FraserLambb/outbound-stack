@@ -120,13 +120,14 @@ All of them:
 
 ```bash
 git clone https://github.com/FraserLambb/outbound-stack.git
-for d in outbound-stack/[0-6]-*/*/; do cp -R "$d" ~/.claude/skills/; done
+mkdir -p ~/.claude/skills
+for d in outbound-stack/[0-6]-*/*/; do cp -R "${d%/}" ~/.claude/skills/; done
 ```
 
 One stage (here, Write):
 
 ```bash
-cp -R outbound-stack/3-write/*/ ~/.claude/skills/
+cp -R outbound-stack/3-write/* ~/.claude/skills/
 ```
 
 Then start Claude Code and ask for what you want ("build the offer for this segment",
