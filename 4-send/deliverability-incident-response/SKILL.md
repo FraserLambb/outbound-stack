@@ -44,7 +44,7 @@ Are ALL campaigns dropping, or just one?
    - If inbox placement >85% → deliverability is fine, look at copy/targeting instead
 
 2. **Check domain authentication** (`/email-deliverability-audit` → `check-domain-auth.ts`)
-   - Missing DKIM on any domain → fix immediately (see `/zapmail-domain-setup-public` for reconnect steps)
+   - Missing DKIM on any domain → fix immediately (see `/zapmail-domain-setup` for reconnect steps)
    - DMARC policy=reject with alignment failures → temporarily lower to quarantine
 
 3. **Check warmup status** (`/smartlead-inbox-manager` → `list-health.ts`)
@@ -178,7 +178,7 @@ Check:
   *only* case where a sub-30-day domain gets replaced: it is a confirmed blocklisting, not a reply-rate
   verdict. A young domain is never cancelled on performance — see `/inbox-lifecycle-manager`.)
 - **Domain >90 days old + blacklisted** → try repair. Stop sending for 7 days, submit delisting requests, slowly resume.
-- **If you replace:** archive the old domain, buy a new lookalike via `/zapmail-domain-setup-public`, warm it for 2 weeks before reusing.
+- **If you replace:** archive the old domain, buy a new lookalike via `/zapmail-domain-setup`, warm it for 2 weeks before reusing.
 
 ## Decision tree: "inbox blocked in warmup"
 
@@ -207,7 +207,7 @@ npx tsx scripts/tag-inboxes.ts --ids=<id> --add-tag=retired --remove-tag=active
 npx tsx scripts/set-warmup.ts --mode=disable --ids=<id>
 
 # Replace — buy new domain, create new inbox
-# See /zapmail-domain-setup-public
+# See /zapmail-domain-setup
 ```
 
 ## Decision tree: "Gmail marking as promotional"
@@ -265,7 +265,7 @@ Meanwhile: continue the weekly rhythm via `/cold-email-weekly-rhythm`, which cat
 - `/email-deliverability-audit` — the diagnostic suite you run first
 - `/inbox-lifecycle-manager` — when the verdict is "this domain is burned", the cancel/replace/buy decision
 - `/smartlead-inbox-manager` — tag, rotate, retire inboxes
-- `/zapmail-domain-setup-public` — replace a burned domain
+- `/zapmail-domain-setup` — replace a burned domain
 - `/positive-reply-scoring` — confirm recovery (reply rate back to baseline)
 
 ## The 1% rule sanity check

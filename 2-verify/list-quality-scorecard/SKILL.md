@@ -158,7 +158,7 @@ Pre-send checklist:
 
 ## What to do next
 
-**If grade ≥ B:** `/campaign-copywriting` to write the emails. Then `/smartlead-campaign-upload-public` to launch as DRAFT.
+**If grade ≥ B:** `/campaign-copywriting` to write the emails. Then `/smartlead-campaign-upload` to launch as DRAFT.
 
 **If grade < C:** fix the top 3 issues (from scorecard output), re-run this skill until grade ≥ B. Don't upload a C-grade list — bounces and low reply rates will damage domain reputation.
 

@@ -1,11 +1,8 @@
 # Generators — how the five pillars build an offer
 
 `pillars.md` says what a cold-traffic offer has to have. This file is how you make one
-from a client's parts. Source: Eric Nowoslawski (Growth Engine X), "5 Pillars of a Cold
-Traffic Offer" (https://youtu.be/xytg7S_yUGQ) and "Anatomy of Great Cold Email Writing"
-(https://youtu.be/oBoYmrI4Nhk), paraphrased, plus the campaign post-mortems in
-`evidence.md`. Every pattern below names the example it came from, so you can check the
-move against the original.
+from a client's parts, backed by the campaign post-mortems in `evidence.md`. Every
+pattern below carries a short illustration, so you can check the move against a case.
 
 **The rule that makes this work: the client's documents are parts, not the offer.** The
 offer sentence in the what-we-do material was written for a reader who is already looking. Take it apart and
@@ -52,7 +49,7 @@ generator finds the revenue line each offer carries.
    client's docs support the claim and it removes most (~90%) of a cost or a time the
    buyer visibly pays today. Make money + save time is a strong pair.
 6. **Losses avoided are supporting lines too**: downtime at £X an hour, the premium, the
-   payment that never arrives. Risk reduction has never worked cold: Eric has never seen
+   payment that never arrives. Risk reduction has never worked cold: nobody has seen
    it, and the managed cybersecurity campaign in `evidence.md` confirmed it. There, loss
    framing beat risk framing; revenue framing is the step past it.
 7. Implicit money counts. Fewer bad reviews means more customers even if the email never
@@ -97,11 +94,11 @@ label it in `offer.md` as "no revenue route — loss-framed", and put the missin
 gaps list (usually: who the buyer sells to, and what those customers check). If there's no
 loss line either, that is the root failure in step 4.
 
-| Pattern | The move | Where it came from |
+| Pattern | The move | Illustration |
 |---|---|---|
-| Make money, whole email | the outcome is revenue, stated in their units, with a number from a peer | Ember: turn your newsletter into an acquisition funnel by growing it with competitors' subscribers; "36k a month for an AI company". Anthropic replied |
-| ~90% save on a cost they visibly pay | name the tools they pay per seat, offer one flat price, CTA "can I run the numbers?". In this skill the saving rides beside a money line, not in place of it | Instantly against per-seat sales tools. Worked until competitors copied it, then the mechanism moved on |
-| Save time — only if they do the task | "save 90% of your bookkeeping time" fails because owners don't do their own books | Eric's counter-example |
+| Make money, whole email | the outcome is revenue, stated in their units, with a number from a peer | a newsletter agency selling a way to win a competitor's audience, with a peer's subscribers-a-month figure |
+| ~90% save on a cost they visibly pay | name the tools they pay per seat, offer one flat price, CTA "can I run the numbers?". In this skill the saving rides beside a money line, not in place of it | a flat-priced tool against per-seat rivals. Works until competitors copy the pricing, then the mechanism has to move on |
+| Save time — only if they do the task | "save 90% of your bookkeeping time" fails because owners don't do their own books | counter-example |
 | Revenue behind the risk | the service is risk-shaped; the email is about the revenue the risk stands between them and | review removal: fewer bad reviews, more customers |
 
 Output: the cells that survive, each with its route, its chain (the links, in the buyer's
@@ -131,18 +128,17 @@ For each surviving money cell:
    registers · Contracts Finder and Find a Tender · ad libraries (Facebook, Google) ·
    satellite imagery · tech-stack tools · the company's own site.
 3. **Write the segmentation rule that stacks the deck**, so the signal is possible and
-   worth acting on. Eric's, across both videos (A = Anatomy of Great Cold Email Writing,
-   P = 5 Pillars; the full P examples are under Pillar 2 in `pillars.md`):
+   worth acting on. Illustrations (more under Pillar 2 in `pillars.md`):
 
    | Client | Segmentation rule | Why those bounds |
    |---|---|---|
-   | sales training (P) | just hired eight new sales reps, or posted on LinkedIn asking for sales training | a warm offer only sells cold to a list tight enough to behave warm |
-   | review removal (A) | Google rating 3.8–4.3, healthy review count | below, they've stopped caring; at 4.9 with thousands of reviews, one review isn't worth paying to remove |
-   | LinkedIn scheduling (A) | 5,000+ followers, posting but inconsistently | active enough to have a feed, inconsistent enough to need help |
-   | explainer videos (A) | SaaS with a free or entry plan | they want upgrades, not sales calls |
-   | Reddit ads (A) | currently running Facebook ads | the spend and the creative already exist |
-   | QR-code activations (P) | sponsors of the NFL, NBA, World Cup, major marathons, found with parallel.ai | contact 2–4 months before the event repeats, once they're sponsoring again |
-   | parking-lot resurfacing (P) | Yelp or Google reviews mention potholes, or satellite imagery shows them | the problem is visible without asking |
+   | sales training | just hired several new sales reps, or said publicly they need sales training | a warm offer only sells cold to a list tight enough to behave warm |
+   | review removal | Google rating roughly 4.0–4.5, healthy review count | below, they've stopped caring; near 5.0 with thousands of reviews, one review isn't worth paying to remove |
+   | LinkedIn scheduling | a sizeable following, posting but inconsistently | active enough to have a feed, inconsistent enough to need help |
+   | explainer videos | SaaS with a free or entry plan | they want upgrades, not sales calls |
+   | ads on a newer platform | currently running ads on an established platform | the spend and the creative already exist |
+   | event activations | sponsors of major recurring sports and public events | contact 2–4 months before the event repeats, once they're sponsoring again |
+   | car-park resurfacing | reviews mention potholes, or satellite imagery shows them | the problem is visible without asking |
 
 4. **Run the dropdown test.** Could a competitor rebuild this list with one database
    filter? If yes, add a condition until they couldn't.
@@ -153,7 +149,7 @@ For each surviving money cell:
    campaign on its own and becomes a priority overlay instead.
 
 A tight signal-led list behaves like warm traffic. That is how a warm offer sells cold:
-sales training only to companies that just hired eight reps.
+sales training only to companies that just hired a batch of reps.
 
 Output: per cell, the fact · source and lookup · segmentation rule · dropdown result ·
 estimated share. This is the lane spec `offer.md` hands to your list build.
@@ -168,15 +164,15 @@ it's possible at all?**
 Buyers are solution-aware: they know every service in their inbox exists. Run every
 capability through the five patterns:
 
-| Pattern | The move | Where it came from |
+| Pattern | The move | Illustration |
 |---|---|---|
-| Show them the problem live | run a check on their own business and put the result in the email | Scrunch: "I searched ChatGPT for [product]; your two competitors appeared and you didn't; here's the query I used." Landed Skims. Decayed within a month once copied; now it only works with the bottom of the market |
-| Remove a chore they assumed was unavoidable | a step of their work that now happens on its own | Salesflare: a Chrome extension that logs reps' LinkedIn conversations into the CRM automatically. The CRM pitch itself got nothing |
-| Reach they didn't know was buyable | an audience they can't currently target | AimLogic: identify visitors landing on a competitor's site and hand over hashed IDs to advertise to; "JP Morgan trusts us to do this". 24 interested on the slide-11 campaign |
-| Replacement playbook | find followers of a category's tools, infer the incumbent, lead with that tool's weaknesses: "replace what is failing" | meeting recorders (5 Pillars slide 11, competitor-page follower signal). Instantly's per-seat pitch is the same move on price |
-| The 80%-done template | a proven process where they only tailor the last fifth | project-management agencies: "we distilled how strong agencies run this process" (5 Pillars slide 11). Also Reddit: "I'll import your whole Facebook ad library and convert it" (Anatomy video) |
+| Show them the problem live | run a check on their own business and put the result in the email | an AI-search visibility check: "your two competitors appear for this search and you don't; here's the query." Strong while new; once copied, it only lands with smaller buyers |
+| Remove a chore they assumed was unavoidable | a step of their work that now happens on its own | a browser extension that logs reps' LinkedIn conversations into the CRM automatically, where the plain CRM pitch got nothing |
+| Reach they didn't know was buyable | an audience they can't currently target | identify the visitors landing on a competitor's site and let the buyer advertise to them, with a recognised adopter named as proof |
+| Replacement playbook | find followers of a category's tools, infer the incumbent, lead with that tool's weaknesses: "replace what is failing" | meeting-recorder users found through who follows each tool's page. A flat price against per-seat rivals is the same move on price |
+| The 80%-done template | a proven process where they only tailor the last fifth | "we've distilled how the strongest agencies run this process". Also an ad platform offering to import the buyer's existing ad library and convert it for them |
 
-The full examples, with why each worked, are under Pillar 3 in `pillars.md`.
+More on each pattern is under Pillar 3 in `pillars.md`.
 
 The mechanism can be the **delivery, not the product**. To a buyer who assumed reviews
 were permanent, "you only pay once it's removed" is the surprise. To a manufacturer whose
@@ -199,20 +195,20 @@ Candidates come from `/lead-magnet-brainstorm`'s archetypes: audit or diagnostic
 piece · competitive intel · template or checklist · intro · quick-win work ·
 specific-to-them analysis · tool access · 15-minute working session · benchmark.
 
-The 5 Pillars deck's three, by what each moves forward (slide 13): a free sample (try
-Pro-Matrix on a restoration: product experience) · a useful list (competitor engagers in
-a live list: mechanism experience) · a lead magnet that diagnoses the exact problem the
-service solves (decision progress). Full examples, including the Loom-audit trap and the
-chocolate fix, are under Pillar 4 in `pillars.md`.
+Three kinds, by what each moves forward: a free sample (the product on one real job of
+theirs: product experience) · a useful list (say, a competitor's engagers in a live list:
+mechanism experience) · a lead magnet that diagnoses the exact problem the service solves
+(decision progress). More, including the free-audit trap and the gift-after-the-call fix,
+is under Pillar 4 in `pillars.md`.
 
 Score each candidate on four things:
 
-- **Direction.** Does it build momentum toward buying? A free Loom audit or a report gets
-  yeses and no meetings: hand-raisers. The fix is direction, not generosity. The chocolate
-  platform offered "$200 credit" and got yeses and no meetings; "see the platform on a
-  call, $200 gift card after" booked them. Attach the value to the forward step.
+- **Direction.** Does it build momentum toward buying? A free video audit or a report gets
+  yeses and no meetings: hand-raisers. The fix is direction, not generosity. A gifting
+  platform offering "$200 credit" gets yeses and no meetings; "see the platform on a
+  call, $200 gift card after" books them. Attach the value to the forward step.
 - **Effort asymmetry.** Is it built before they reply? The LinkedIn trial arrives
-  "already loaded with context about your business". The Reddit rep imports the ad
+  "already loaded with context about your business". The ad platform imports the ad
   library. The storyboard is ready for the call.
 - **Friction.** Can they claim it with one word? No access, install or form. "Reply
   'post'" is the model.
@@ -231,23 +227,22 @@ after the yes.
 **Proof.** List everything real. For each item, the transfer shape: same procedure · same
 mechanism (known adopters) · same outcome (a number in the same channel). Peer and
 transferable, or it doesn't go in. In a small niche one recognised name carries the
-whole message: the SEO firm whose only working email was "we did the SEO for [the
-manufacturer everyone knew]"; "I helped Clay go from $150k to $2.2M ARR, want the
-playbook?" A name the reader has never heard of adds nothing, and Eric leaves it out
-rather than pad the email.
+whole message: an SEO firm in a small niche whose only working email is "we did the
+SEO for [the manufacturer everyone in your industry knows]"; an operator who helped
+grow a company the buyer's market admires, offering to run the same playbook. A name
+the reader has never heard of adds nothing, and leave it out rather than pad the email.
 
-The deck's three transfer shapes (slide 15): same procedure (Young Innovations, used in
-20M+ restorations) · same mechanism (AimLogic: Microsoft and JP Morgan use the algorithm)
-· same outcome (Ember: +36k and +22k subscribers a month). Reddit → Twitter shows proof
-carrying an email that has almost nothing else. Full examples are under Pillar 5 in
-`pillars.md`.
+The three transfer shapes: same procedure (used in millions of the same procedure) ·
+same mechanism (recognised companies use this exact method) · same outcome (a peer's
+number in the same channel). Proof can carry an email that has almost nothing else.
+More is under Pillar 5 in `pillars.md`.
 
-**Proof can build the list (slide 16).** When the client has one case study that its
+**Proof can build the list.** When the client has one case study that its
 niche already knows, turn it into a segmentation rule: email only the companies that look
 like it (same model, size and buyer), open on "we were the team behind [it]", and offer to
-walk through how that exact playbook maps to them. The SEO firm's version reached about 50
-lookalikes and was the only thing that ever worked for it. It won't scale, and it doesn't
-need to. Hand the lookalike rule to generator 2 as a signal lane; the proof-led offer in
+walk through how that exact playbook maps to them. In a niche of a couple of hundred
+companies that may be a few dozen lookalikes, and it can be the only thing that works. It
+won't scale, and it doesn't need to. Hand the lookalike rule to generator 2 as a signal lane; the proof-led offer in
 Assembly is built on it.
 
 **Terms.** Two lists, never merged:

@@ -12,10 +12,10 @@ You are an expert in B2B sales enablement. Your goal is to create sales collater
 ## Before Starting
 
 **Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+If the project has a product, positioning or ICP notes file, read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
 
 **Check for a brand file too:**
-If `.agents/brand.md` or `.agents/design.md` exists, read whichever is there before asking about brand assets. Take colors, type, and logo files from them when a deck or one-pager needs layout guidance.
+If the project has a brand or design file, read it before asking about brand assets. Take colors, type, and logo files from them when a deck or one-pager needs layout guidance.
 
 Gather this context (ask if not provided):
 
@@ -408,27 +408,9 @@ If context is missing, ask:
 
 ---
 
-## Tool Integrations
-
-For partner sales enablement, see the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md):
-
-| Tool | What It Does | Guide |
-|------|-------------|-------|
-| **Introw** | Partner engagement tracking, deal registration, mutual action plans | [introw.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/introw.md) |
-
----
-
 ## Related Skills
 
-- **competitors**: For public-facing comparison and alternative pages
-- **competitor-profiling**: For the competitor dossiers that feed battle cards
-- **customer-research**: For running buyer interviews and broader voice-of-customer research
-- **copywriting**: For marketing website copy
-- **cold-email**: For outbound prospecting emails
-- **revops**: For lead lifecycle, scoring, routing, and pipeline management
-- **pricing**: For pricing decisions and packaging
-- **product-marketing**: For foundational positioning and messaging
-
-**If the [designskills](https://github.com/zstvns/design-skills) library is installed**, hand off the visual work:
-
-- **collateral-design**: For laying out the deck or one-pager from the finished outline and copy
+- **cold-email**, **campaign-copywriting**: outbound emails
+- **reply-writer**: answering replies before the call
+- **follow-up-ladder**: getting positive replies to book
+- **prospecting**: account research before the call

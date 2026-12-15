@@ -196,7 +196,7 @@ is the judgment call, and the template below is what it should look like:
 ### 6. Act on the action items
 
 Feed the action items into the right skills:
-- Missing DKIM / SPF → `/zapmail-domain-setup-public` to reconnect domains through Zapmail
+- Missing DKIM / SPF → `/zapmail-domain-setup` to reconnect domains through Zapmail
 - Blocked inboxes → `/smartlead-inbox-manager` to tag "retired" and rotate in insurance
 - Campaign schedule issues → Smartlead campaign schedule settings
 - Bad copy flagged → `/spam-word-checker` on the campaign copy
@@ -261,9 +261,9 @@ appear — that rewrites the signal you are trying to measure.
 ## Related skills
 
 - `/smartlead-inbox-manager` — execute the action items (rotate, retag, warmup settings)
-- `/zapmail-domain-setup-public` — fix DNS/auth issues at the domain provider
+- `/zapmail-domain-setup` — fix DNS/auth issues at the domain provider
 - `/spam-word-checker` — check copy for spam-triggering phrases
-- `/deliverability-test-public` — lighter-weight SMTP vs Gmail vs Outlook reply/bounce comparison
+- `/deliverability-test` — lighter-weight SMTP vs Gmail vs Outlook reply/bounce comparison
 - `/inbox-lifecycle-manager` — acts on the verdict: cancel, promote reserves, plan the buy
 
 ## Scripts

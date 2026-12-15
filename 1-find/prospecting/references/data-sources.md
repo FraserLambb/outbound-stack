@@ -13,8 +13,8 @@ Tool selection guide for prospecting across all three branches.
 | **Tech stack qualification (SaaS)** | BuiltWith, Wappalyzer, the account's own subprocessors page | BuiltWith has wider coverage + paid plans for bulk; Wappalyzer is lighter + free for small use; a subprocessors page is free and first-party but covers only vendors that touch customer data (see signal-plays.md) |
 | **Funding signals (SaaS)** | Crunchbase, Pitchbook | Crunchbase free tier sufficient for early signals; Pitchbook for deeper investor data |
 | **Email pattern discovery** | Hunter, Snov, Apollo | Pattern guessing — followed by verification |
-| **Email deliverability verification** | Truelist, Hunter, NeverBounce, ZeroBounce | Always verify before adding to outreach lists |
-| **Visitor identification (warm intent)** | RB2B, Warmly, Vector, Ploy ◆ (sites hosted on Ploy) | Anonymous traffic → company or person identification |
+| **Email deliverability verification** | MillionVerifier, Hunter, NeverBounce, ZeroBounce | Always verify before adding to outreach lists |
+| **Visitor identification (warm intent)** | RB2B, Warmly, Vector | Anonymous traffic → company or person identification |
 | **Intent data** | ZoomInfo Intent, 6sense, Bombora | Pre-warmed signals; mid-market+ pricing |
 | **Trigger event monitoring** | Google Alerts, Feedly, LinkedIn Sales Nav alerts | Free options are sufficient for most |
 | **Local business discovery** | Google Maps (manual), Yelp, Facebook Pages | Browser-assisted, not bulk-extracted |
@@ -36,7 +36,6 @@ Tool selection guide for prospecting across all three branches.
 - Email accuracy ~60–80% — always validate
 - Bulk export limits apply
 
-**Integration**: see [apollo.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/apollo.md)
 
 ---
 
@@ -55,7 +54,6 @@ Tool selection guide for prospecting across all three branches.
 - Per-credit pricing can spike on large lists
 - Complexity overhead — easy to over-engineer workflows
 
-**Integration**: see [clay.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/clay.md)
 
 ---
 
@@ -74,7 +72,6 @@ Tool selection guide for prospecting across all three branches.
 - Overkill for SMB prospecting
 - Locked into multi-year contracts typically
 
-**Integration**: see [zoominfo.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/zoominfo.md)
 
 ---
 
@@ -86,7 +83,6 @@ Tool selection guide for prospecting across all three branches.
 - Coverage and false-positive rates vary by ICP; run the bake-off in [sourcing-and-enrichment.md](sourcing-and-enrichment.md) before committing
 - Verify results anyway; finding an address isn't the same as confirming it
 
-**Integration**: see [fullenrich.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/fullenrich.md) and [leadmagic.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/leadmagic.md)
 
 ---
 
@@ -94,7 +90,6 @@ Tool selection guide for prospecting across all three branches.
 
 Clearbit was absorbed into HubSpot (Breeze Intelligence). Its free tools ended in 2025, and new standalone API access is no longer generally available. Use HubSpot's enrichment if you're on HubSpot; otherwise use the providers above.
 
-**Integration**: see [clearbit.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/clearbit.md)
 
 ---
 
@@ -114,28 +109,18 @@ Clearbit was absorbed into HubSpot (Breeze Intelligence). Its free tools ended i
 
 **Watch out for**:
 - Both are pattern-guessing tools — accuracy depends on the target company's email pattern being inferable
-- Always run results through a dedicated validator (Truelist or similar) before outreach
+- Always run results through a dedicated validator (MillionVerifier or similar) before outreach
 
-**Integrations**: see [hunter.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/hunter.md), [snov.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/snov.md)
 
 ---
 
-## Truelist
+## Email verifiers
 
-**Use for**: Email deliverability validation before adding contacts to outreach lists. Critical safety step.
+**Use for**: deliverability validation before contacts go into an outreach list. A critical safety step.
 
-**Strengths**:
-- Single-email sync verification (`/api/v1/verify_inline`) + bulk async (`/api/v1/verify`)
-- Returns `email_state` (ok / email_invalid / risky / unknown / accept_all) + `email_sub_state` (email_ok / is_disposable / is_role / unknown_error / failed_smtp_check) + did-you-mean typo suggestions
-- Catches catch-all domains, role accounts, spam traps, disposable providers
-- Official MCP server for agent-driven workflows (Claude, Cursor, VS Code)
-- Official SDKs in 7 languages + framework integrations (Django, Laravel, Next.js, Rails, React, Svelte, Vue, WordPress)
-- Native integrations with Mailchimp, Klaviyo, HubSpot, Zapier, Make, n8n, Clay, Salesforce, more
-- Pay-per-email pricing
+Pick one that returns catch-all (accept-all), role, disposable and invalid states, and supports both single and bulk checks (MillionVerifier, NeverBounce, ZeroBounce, Bouncer and others).
 
-**Why this matters**: Cold email reputation craters when bounce rates exceed 2%. Validating before sending is non-negotiable. Apollo/ZoomInfo/Hunter data is often 60–80% accurate — Truelist catches the rest.
-
-**Integration**: see [truelist.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/truelist.md)
+**Why this matters**: cold email reputation craters when bounce rates go over 2%. Validating before sending is non-negotiable. Database emails are often only 60 to 80% accurate, and the verifier catches the rest.
 
 ---
 
@@ -207,7 +192,6 @@ Cross-reference both for high-confidence tech stack signals.
 - Very-popular repos (100K+ stars) are mostly noise; smaller targeted repos (5K–25K) give better signal density
 - Most prospects are individuals, not company contacts directly — need to figure out their company from `company` field or LinkedIn
 
-**Integration**: see [github.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/github.md)
 
 ---
 
@@ -236,7 +220,6 @@ Both tools can technically point at any URL. The hard rule:
 
 Discovery happens on platforms (manual browser-assisted research). Extraction happens on individual public business sites.
 
-**Integrations**: see [firecrawl.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/firecrawl.md), [browserbase.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/browserbase.md)
 
 ---
 
@@ -253,20 +236,7 @@ Discovery happens on platforms (manual browser-assisted research). Extraction ha
 - Privacy/GDPR considerations — verify your privacy policy disclosures
 - Person-level identification raises higher concerns than company-level
 
-**Integration**: see [rb2b.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/rb2b.md)
 
-## Built into a site platform (Ploy ◆)
-
-Some site platforms identify visitors natively. Ploy, a [Verified Partner](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md#verified-partners) of this repository (disclosure, not endorsement), returns person, company, title, and pages viewed for visitors to sites hosted on it, with contact enrichment alongside.
-
-**Watch out for**:
-- Only works if the site is hosted on Ploy; for any other site use a pixel tool like RB2B, Warmly, or Vector
-- Metered by plan (as of 2026-10: 50 enrichments a month on Starter, 1,000 on Pro)
-- Ploy says no consent banner is needed; the same privacy and person-level cautions as above still apply, and the legal call is yours
-
-**Integration**: see [ploy.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/ploy.md)
-
----
 
 ## Free / browser-only fallbacks
 
@@ -290,12 +260,12 @@ Slower than tooled-up workflows, but produces high-quality smaller lists if the 
 
 A typical full-stack prospecting workflow:
 
-1. **Define ICP** from product-marketing context (no tools needed)
+1. **Define ICP** from your product or ICP notes (no tools needed)
 2. **Initial list** from Apollo or ZoomInfo (firmographic filter)
 3. **Enrich** with Clay (waterfall: tech stack, funding, trigger events)
 4. **Decision-maker mapping** in LinkedIn Sales Nav (manual)
 5. **Email pattern discovery** with Hunter or Apollo's built-in
-6. **Email validation** with Truelist before final list
+6. **Email validation** with your email verifier before final list
 7. **Hand off** to cold-email skill for outreach copy
 
 Adapt this sequence based on which tools the user actually has.

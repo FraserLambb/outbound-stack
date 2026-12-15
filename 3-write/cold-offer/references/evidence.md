@@ -1,6 +1,6 @@
 # Campaign evidence
 
-The pillars come from Eric's client base. This file holds what real campaigns run with
+The pillars come from a large base of real campaigns. This file holds what real campaigns run with
 this skill say, so the rules rest on campaign data too. It starts with one worked
 post-mortem (the client is anonymised). Add every campaign post-mortem of your own here —
 newest at the top.

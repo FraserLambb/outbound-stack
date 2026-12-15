@@ -52,7 +52,7 @@ Once locked:
 
 - Any campaign where per-lead custom variables are needed (beyond just {first_name})
 - When you have 50+ leads and want personalization without manual writing
-- When `/auto-research-public` or similar orchestration skills need parallel personalization
+- When `/auto-research` or similar orchestration skills need parallel personalization
 
 ## Don't use this for
 
@@ -63,7 +63,7 @@ Once locked:
 
 - Any campaign where per-lead custom variables are needed (beyond just {first_name})
 - When you have 50+ leads and want personalization without manual writing
-- When `/auto-research-public` or similar orchestration skills need parallel personalization
+- When `/auto-research` or similar orchestration skills need parallel personalization
 
 ## Don't use this for
 
@@ -264,12 +264,12 @@ Before uploading, manually spot-check 5 random leads per variant. Common issues:
 
 ## What to do next
 
-**This is a pattern doc, not a standalone skill.** It's invoked by `/auto-research-public` and `/campaign-copywriting` when they need per-lead personalization at scale.
+**This is a pattern doc, not a standalone skill.** It's invoked by `/auto-research` and `/campaign-copywriting` when they need per-lead personalization at scale.
 
 If you're reading this directly, you're probably designing a new campaign-orchestration flow — return to whichever skill sent you here.
 
 ## Related skills
 
-- `/auto-research-public` — the primary consumer of this pattern
+- `/auto-research` — the primary consumer of this pattern
 - `/icp-onboarding` — produces the `client-profile.yaml` the prompt pulls from
 - `/cold-email-starter-kit` references `03-campaign-copywriting.md` for copy principles the prompt enforces

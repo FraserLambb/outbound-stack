@@ -5,7 +5,6 @@ description: Final deliverability safety check for cold email copy, run after /c
 
 # Spam Word Checker
 
-Adapted from GrowthEngineX's spam-word-checker (MIT).
 
 > **Relaxed version.** Upstream banned 250+ terms outright and ran as an always-on author of
 > every line. This version runs **last**, as a safety check: /cold-offer and

@@ -1,33 +1,32 @@
 # Credits
 
-## GrowthEngineX: coldoutboundskills
+Some skills here started from other MIT-licensed projects. Their copyright and licence
+notices are kept in a LICENSE file inside each of those skill folders and in `licenses/`.
 
-https://github.com/growthenginenowoslawski/coldoutboundskills · MIT · Copyright (c) 2026
-GrowthEngineX
+## coldoutboundskills (GrowthEngineX)
 
-Included unchanged: clay-playbooks, competitor-engagers, google-maps-list-builder,
-icp-prompt-builder, list-builder, list-expander, perfect-company-list, playbook-fundraising,
-playbook-hiring-surge, playbook-job-posting-language, playbook-lookalikes,
-playbook-new-in-role, playbook-tech-on-website, list-quality-scorecard,
-playbook-company-name-cleaning, playbook-first-name-cleaning, lead-magnet-brainstorm,
-personalization-subagent-pattern, email-deliverability-audit,
-deliverability-incident-response, inbox-lifecycle-manager, positive-reply-scoring.
+https://github.com/growthenginenowoslawski/coldoutboundskills · MIT
 
-Adapted: spam-word-checker started from theirs. campaign-copywriting began from their
-campaign-copywriting and has since been rewritten.
+Adapted from it: auto-research, blitz-list-builder, campaign-strategy, clay-playbooks, cold-email-kickoff,
+cold-email-starter-kit,
+cold-email-weekly-rhythm, competitor-engagers, deliverability-incident-response,
+deliverability-test, disco-like, email-deliverability-audit, experiment-design,
+google-maps-list-builder, icp-onboarding, icp-prompt-builder, inbox-lifecycle-manager,
+lead-magnet-brainstorm, list-builder, list-expander, list-quality-scorecard,
+perfect-company-list, personalization-subagent-pattern, positive-reply-scoring,
+prospeo-full-export, prospeo-search-api, smartlead-api, smartlead-campaign-upload,
+smartlead-inbox-manager, zapmail-domain-setup and every playbook-* skill.
 
-Some of their skills mention other skills or scripts from their repo that aren't included
-here. Get those from the original repo.
+spam-word-checker and campaign-copywriting began from their versions and have since been
+rewritten. The five-pillar offer framework in cold-offer draws on ideas they've published.
 
-## Corey Haines: marketingskills
+## marketingskills (Corey Haines)
 
-https://github.com/coreyhaines31/marketingskills · MIT · Copyright (c) 2025 Corey Haines
+https://github.com/coreyhaines31/marketingskills · MIT
 
-Included unchanged: prospecting, cold-email, sales-enablement. Their test files (evals) are
-left out.
+Adapted from it: prospecting, cold-email, sales-enablement.
 
 ## Outbase Pro
 
-Ours: gtm-strategy, email-waterfall, cold-offer, campaign-copywriting, spam-word-checker
-(adapted), campaign-launch-check, inbox-estate, reply-writer, follow-up-ladder. MIT, see
-LICENSE.
+Written by us: gtm-strategy, email-waterfall, cold-offer, campaign-copywriting,
+spam-word-checker, campaign-launch-check, inbox-estate, reply-writer, follow-up-ladder.

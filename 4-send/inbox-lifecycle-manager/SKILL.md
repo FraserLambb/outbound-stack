@@ -25,7 +25,7 @@ an explicit human "yes", changes a tag, a campaign, or a provider subscription.
   `SENDER_BURNED` verdict and you need to act on it
 
 **Not this skill:** *why* a domain is bad (`/email-deliverability-audit`), fixing DNS
-(`/zapmail-domain-setup-public`), an acute incident (`/deliverability-incident-response`),
+(`/zapmail-domain-setup`), an acute incident (`/deliverability-incident-response`),
 warmup settings and signatures (`/smartlead-inbox-manager`).
 
 ---
@@ -169,7 +169,7 @@ domains_to_buy   = ceil(inboxes_to_buy / inboxes_per_domain)     # 2 per domain
 Express the ask to a human in **emails/day of capacity**, not in domain count — "we are 900/day
 short" is a decision; "we need 10 domains" is an implementation detail they cannot sanity-check.
 
-Buy new domains with `/zapmail-domain-setup-public`, then warm them via `/smartlead-inbox-manager`.
+Buy new domains with `/zapmail-domain-setup`, then warm them via `/smartlead-inbox-manager`.
 New domains are not capacity for **at least 14 days of warmup plus the 30-day judging age** — plan
 the buy a month before you need the sends.
 
@@ -345,7 +345,7 @@ domain and its reputation are gone. Decide fast, and check the provider's revert
 ## What to do next
 
 - **Cancels approved and applied:** buy replacements now, not when you feel the shortfall —
-  `/zapmail-domain-setup-public`, then warm for 14 days via `/smartlead-inbox-manager`.
+  `/zapmail-domain-setup`, then warm for 14 days via `/smartlead-inbox-manager`.
 - **Plan shows no cancels and you are at goal:** nothing to do. Re-run next week.
 - **Plan is mostly `INSUFFICIENT_DATA`:** your fleet is bigger than your send volume. Consolidate
   onto fewer domains before you buy more.
@@ -357,9 +357,9 @@ domain and its reputation are gone. Decide fast, and check the provider's revert
 - `/email-deliverability-audit` — *why* a domain is failing (auth, placement, bounce codes)
 - `/deliverability-incident-response` — acute triage when something breaks today
 - `/smartlead-inbox-manager` — tags, warmup, signatures; the mechanics this skill plans
-- `/zapmail-domain-setup-public` — buying and provisioning the replacements
+- `/zapmail-domain-setup` — buying and provisioning the replacements
 - `/cold-email-weekly-rhythm` — where this loop sits in the week
-- `/deliverability-test-public` — reply/bounce comparison by inbox type
+- `/deliverability-test` — reply/bounce comparison by inbox type
 
 ## Scripts
 

@@ -401,11 +401,10 @@ now a number the installers would stand behind.
 
 ---
 
-## The anatomy of a great cold email: six questions, ten levers
+## What a cold email has to answer: six questions, ten levers
 
-Paraphrased from Eric Nowoslawski, "Anatomy of Great Cold Email Writing" (Cold Outbound
-Clips, 12 Aug 2026, https://youtu.be/oBoYmrI4Nhk). A reader skims every cold email against
-six unspoken questions, and each one the email leaves open is a reason to stop reading.
+A reader skims every cold email against six unspoken questions, and each one the email
+leaves open is a reason to stop reading.
 
 | The reader asks | The lever that answers it |
 |---|---|
@@ -416,17 +415,16 @@ six unspoken questions, and each one the email leaves open is a reason to stop r
 | What do I risk by saying yes? | Risk reversal |
 | Is the next step worth it on its own? | A CTA worth taking + effort asymmetry |
 
-The slide (Part two, "The six questions") words them from the writer's side: why them, why
-now · what relevant social proof can I show · why believe you looked · what does this cost
-them · what's their risk in saying yes · is the CTA worth taking alone. Its point: every
-reader runs this checklist fast and without noticing, and each unanswered question hands
-them an exit.
+From the writer's side, the same six: why them, and why now · what relevant proof can I
+show · why would they believe I looked · what does this cost them · what do they risk by
+saying yes · is the CTA worth taking on its own. Every reader runs this checklist fast and
+without noticing, and each unanswered question hands them an exit.
 
-The ten levers, as the slide's lever library defines them:
+The ten levers:
 - **Signal** — a specific, verifiable reason you're emailing today, not last year
 - **Segmentation** — the list is filtered so the signal can even exist. It decides who's eligible; it doesn't personalise
 - **Specificity as proof** — a detail only someone who actually looked would have
-- **Social proof** — a customer like them, or a result you got ("we did this for a company like yours"). None of the four teardowns uses it, and every one would be stronger with it. Relevant only: a name they've never heard of makes their eyes glaze over, and with a strong enough offer Eric leaves it out
+- **Social proof** — a customer like them, or a result you got ("we did this for a company like yours"). It is the lever most often missing, and most emails would be stronger with it. Relevant only: a name they've never heard of adds nothing, and with a strong enough offer leave it out
 - **Pain in money** — the cost named in money, framed as a loss they're already taking
 - **Risk reversal** — you carry the risk: they pay on results, or try it free
 - **Effort asymmetry** — the work is half-done before they reply; you spent the hour, not them
@@ -434,16 +432,15 @@ The ten levers, as the slide's lever library defines them:
 - **Objection pre-handle** — answer the obvious "but" before they get to think it
 - **Reciprocity** — give something real, up front, with no strings
 
-The teardown slides also use two labels inside these: **AI personalisation** (a line that
-references their actual post or page, a form of specificity as proof) and **ease of yes**
-(one word, the easy half of a CTA worth taking).
+Two labels sit inside these: **AI personalisation** (a line that references their actual
+post or page, a form of specificity as proof) and **ease of yes** (one word, the easy half
+of a CTA worth taking).
 
-The lever library's rule: you won't always pull every one, and most strong emails land
-four or five. Use the levers the prospect's data gives you and reach for the rest when you
-can; one more lever always beats one fewer. **Tag each step-1 body with its levers.** If
-both bodies pull the same levers the same way, one of them is redundant. Each worked email
-in `references/anatomy-emails.md` carries the slide's own lever notes, and its closing
-section covers clients who can't pull most of them.
+You won't always pull every lever, and most strong emails land four or five. Use the
+levers the prospect's data gives you and reach for the rest when you can; one more lever
+always beats one fewer. **Tag each step-1 body with its levers.** If both bodies pull the
+same levers the same way, one of them is redundant. The worked examples in
+`references/frameworks.md` show the levers in use.
 
 
 ## The step-1 test: two subjects x two bodies

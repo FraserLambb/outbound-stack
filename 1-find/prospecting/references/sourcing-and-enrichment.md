@@ -71,7 +71,7 @@ Cut competitors, wrong personas, do-not-contact entries, and duplicates **before
 
 **Default catch-all policy** (use it unless the user opts into something riskier):
 1. **Keep the safest-bet results only**: valid, plus accept-all addresses that a deeper pass resolves to valid.
-2. **Run the deeper pass on the accept-all results only**, not the whole list. A deeper pass uses a verifier that goes beyond the SMTP check (BounceBan, Scrubby, Truelist's Enhanced strategy, and others combine extra signals). Some verifiers only mark catch-alls "risky." In the 54-address list above, the deeper pass resolved 26 of the 36 to valid, 7 to invalid, and left 3 still accept-all. Without it, two thirds of the list would have been dropped or sent blind.
+2. **Run the deeper pass on the accept-all results only**, not the whole list. A deeper pass uses a verifier that goes beyond the SMTP check (BounceBan, Scrubby, LeadMagic and others combine extra signals). Some verifiers only mark catch-alls "risky." In the 54-address list above, the deeper pass resolved 26 of the 36 to valid, 7 to invalid, and left 3 still accept-all. Without it, two thirds of the list would have been dropped or sent blind.
 3. **Drop what is still accept-all** after the deeper pass. Send it only if the user opts in, and then only for Tier 1 accounts, from separate, lower-volume inboxes, with bounces watched closely.
 
 With this policy, one set of campaigns across three brands had 11 bounces on about 3,700 sends (0.29%).

@@ -18,8 +18,6 @@ the copy per lead → you load the campaign into your sending tool (Instantly, S
 - **`craft.md`** — **the six questions and ten levers** (needed for the lever plan), the
   **2×2 step-1 test**, the make-more-money offer angle, first-line strategies, AI
   personalisation, the follow-up templates, spintax, and how to cut a body down.
-- **`anatomy-emails.md`** — Eric's four emails, lever by lever, with a house-rules version
-  of each.
 - **`trigger-proof-framework.md`** — template 4 (trigger and proof), part by part, with the fallbacks.
 
 ## Input sources

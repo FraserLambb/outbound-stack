@@ -92,7 +92,7 @@ operator sets; never read or print them. Keep results in memory, not on disk.
 - **Cost**: near zero.
 - Company-level: the person comes from the TAM or a title search at that company.
 - **Copy may claim**: "you exhibited at / are exhibiting at <event>". Future events give
-  the email a date; pitch 2–4 months before (Eric's sponsor calendar, `signals.md`).
+  the email a date; pitch 2–4 months before (the sponsor calendar in `signals.md`).
 
 ### B2. Event attendees
 - **Public only when the organiser publishes them**: a delegate list, an event-app

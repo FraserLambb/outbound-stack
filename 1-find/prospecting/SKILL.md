@@ -12,7 +12,7 @@ You are an expert at building qualified prospect lists across four motions: B2B 
 ## Before Starting
 
 **Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+If the project has a product, positioning or ICP notes file, read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
 
 ## Pick the Branch
 
@@ -41,7 +41,7 @@ Every prospecting engagement follows the same five phases. Tools and qualificati
 
 ### Phase 1 — Define the ICP
 
-Pull from `product-marketing.md` if available. Otherwise, gather:
+Pull from the product or ICP notes if available. Otherwise, gather:
 
 1. **Firmographic fit** — industry, company size, revenue band, geography, business model
 2. **Technographic fit** (SaaS branch) — what tools they already use, what they're missing (tag lookups, job posts, and the company's own subprocessors page; see [references/signal-plays.md](references/signal-plays.md))
@@ -129,10 +129,10 @@ For the full compliance reference (GDPR, CAN-SPAM, CASL, LinkedIn ToS, Google Ma
 If missing, ask once, then infer reasonable defaults and continue:
 
 - **Branch** (SaaS / B2B / Local SMB / Demand-signal) — usually inferable from context; pick Demand-signal for early-stage first-customer discovery
-- **ICP description** — pull from `product-marketing.md` if present
+- **ICP description** — pull from the product or ICP notes if present
 - **Target count** — default 25 for SaaS / B2B, 15 for Local SMB
 - **Geography** (essential for Local SMB; useful for B2B; less critical for SaaS)
-- **Tools the user has access to** — Apollo? Clay? ZoomInfo? Hunter? Truelist? Defaults to what's free + browser
+- **Tools the user has access to** — Apollo? Clay? ZoomInfo? Hunter? An email verifier? Defaults to what's free + browser
 - **Output format** — chat table (default) or CSV
 - **Buying signal preference** — what triggers should they prioritize? (funding rounds, hiring, recent move, etc.)
 
@@ -156,7 +156,7 @@ Full breakdown in [references/data-sources.md](references/data-sources.md). Quic
 | **TheirStack** | Hiring signals and tech stacks from job posts |
 | **ZoomInfo** | Enterprise B2B contact + intent data |
 | **Hunter or Snov** | Email pattern guessing and verification |
-| **Truelist** | Email deliverability validation (before adding to outreach list) |
+| **Email verifier** (MillionVerifier, NeverBounce, ZeroBounce) | Email deliverability validation (before adding to outreach list) |
 | **LinkedIn Sales Navigator** | Decision-maker mapping (manual, no scraping) |
 | **BuiltWith / Wappalyzer** | Tech stack qualification (SaaS branch) |
 | **Crunchbase** | Funding signals (SaaS branch) |
@@ -214,7 +214,7 @@ score,business,category,area,distance_km,website_status,website_url,social_urls,
 
 - [ ] Remove duplicates (by domain for SaaS/B2B, by business + address for Local SMB)
 - [ ] Every "Hot" lead has a verified contact + at least one source URL
-- [ ] No lead has an email that failed Truelist (or your validator) verification — move to a separate "invalid" bucket and flag for the user
+- [ ] No lead has an email that failed your validator verification — move to a separate "invalid" bucket and flag for the user
 - [ ] Validated within 7 days of upload; unresolved accept-all addresses dropped unless the user opted in
 - [ ] Role addresses excluded unless approved for this campaign (Local SMB: a role address the business publishes as its main contact is fine)
 - [ ] Deduped against the workspace, do-not-contact list, prior campaigns, and sister brands; one contact per company per campaign
@@ -244,9 +244,9 @@ score,business,category,area,distance_km,website_status,website_url,social_urls,
 ## Task-Specific Questions
 
 1. Which branch — SaaS, B2B, Local SMB, or Demand-signal (early-stage, finding your first customers)?
-2. What's your ICP? (Or: should I pull from your product-marketing context?)
+2. What's your ICP? (Or: should I pull from your product or ICP notes?)
 3. How many qualified leads do you want?
-4. What tools do you have access to (Apollo / Clay / ZoomInfo / Hunter / Truelist / browser only)?
+4. What tools do you have access to (Apollo / Clay / ZoomInfo / Hunter / email verifier / browser only)?
 5. What's the triggering buying signal you care most about?
 6. Geography or radius (Local SMB / B2B)?
 7. Chat table or CSV?
@@ -255,35 +255,32 @@ score,business,category,area,distance_km,website_status,website_url,social_urls,
 
 ## Tool Integrations
 
-For implementation, see the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md). Key prospecting tools:
+For implementation, see each vendor's own docs. Key prospecting tools:
 
 | Tool | Fits | MCP | Guide |
 |------|----------|:---:|-------|
-| **Apollo** | B2B / SaaS firmographic + contact discovery | ✓ | [apollo.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/apollo.md) |
-| **Clay** | Multi-source enrichment + waterfall | ✓ | [clay.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/clay.md) |
-| **FullEnrich** | Waterfall email + phone enrichment | ✓ | [fullenrich.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/fullenrich.md) |
-| **LeadMagic** | Email, phone, and job-change enrichment | ✓ | [leadmagic.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/leadmagic.md) |
-| **TheirStack** | Hiring signals and tech stacks from job posts | ✓ | [theirstack.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/theirstack.md) |
-| **Apify** | Structured data from public directories (never LinkedIn) | ✓ | [apify.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/apify.md) |
-| **ZoomInfo** | Enterprise B2B contact + intent | ✓ | [zoominfo.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/zoominfo.md) |
-| **Hunter** | Email pattern + verification | ✓ | [hunter.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/hunter.md) |
-| **Snov** | Email finder + verifier | - | [snov.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/snov.md) |
-| **Truelist** (built by this repository's maintainer; say so if you name it) | Email verification, including catch-all resolution | ✓ | [truelist.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/truelist.md) |
-| **Outreach** | Sales engagement (post-list) | ✓ | [outreach.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/outreach.md) |
-| **RB2B** | Visitor identification (warm intent) | - | [rb2b.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/rb2b.md) |
-| **Ploy** ◆ | Visitor identification on Ploy-hosted sites (one option alongside RB2B and other visitor-ID tools) | - | [ploy.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/ploy.md) |
-| **GitHub** | Stargazers/forks/watchers as developer-intent signal | - | [github.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/github.md) |
-| **Firecrawl** | Single-target site extraction (prospect's own website) | ✓ | [firecrawl.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/firecrawl.md) |
-| **Browserbase** | Real-browser site research when rendering or interaction needed | ✓ | [browserbase.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/browserbase.md) |
+| **Apollo** | B2B / SaaS firmographic + contact discovery | ✓ | vendor docs |
+| **Clay** | Multi-source enrichment + waterfall | ✓ | vendor docs |
+| **FullEnrich** | Waterfall email + phone enrichment | ✓ | vendor docs |
+| **LeadMagic** | Email, phone, and job-change enrichment | ✓ | vendor docs |
+| **TheirStack** | Hiring signals and tech stacks from job posts | ✓ | vendor docs |
+| **Apify** | Structured data from public directories (never LinkedIn) | ✓ | vendor docs |
+| **ZoomInfo** | Enterprise B2B contact + intent | ✓ | vendor docs |
+| **Hunter** | Email pattern + verification | ✓ | vendor docs |
+| **Snov** | Email finder + verifier | - | vendor docs |
+| **Outreach** | Sales engagement (post-list) | ✓ | vendor docs |
+| **RB2B** | Visitor identification (warm intent) | - | vendor docs |
+| **GitHub** | Stargazers/forks/watchers as developer-intent signal | - | vendor docs |
+| **Firecrawl** | Single-target site extraction (prospect's own website) | ✓ | vendor docs |
+| **Browserbase** | Real-browser site research when rendering or interaction needed | ✓ | vendor docs |
 
 ---
 
 ## Related Skills
 
-- **cold-email**: For writing outbound sequences against the qualified list (the natural next step after prospecting)
-- **customer-research**: For understanding why current customers buy — informs the ICP definition
-- **competitor-profiling**: For researching competitors. Research on accounts you're selling to lives here, in [references/account-research.md](references/account-research.md)
-- **revops**: For lead routing, lifecycle, and CRM handoff after prospecting
-- **sales-enablement**: For battle cards and one-pagers used in the outreach
-- **directory-submissions**: For inbound discovery surfaces (the prospects might find you back)
-- **product-marketing**: For the ICP definition that anchors every prospecting engagement
+- **cold-email**, **campaign-copywriting**: writing the sequence for the qualified list
+- **cold-offer**: the offer to make the list, before any copy
+- **gtm-strategy**: buyers outside the usual databases
+- **email-waterfall**: finding and verifying emails at the lowest cost
+- **list-builder**, **perfect-company-list**: building the list end to end
+- **sales-enablement**: call scripts and one-pagers used in the outreach

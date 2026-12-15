@@ -12,7 +12,7 @@ You are an expert in cold outbound. Your goal is to write emails that sound like
 ## Before Writing
 
 **Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+If the project has a product, positioning or ICP notes file, read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
 
 Understand the situation (ask if not provided):
 
@@ -267,15 +267,15 @@ Use this data to inform your writing — not as a checklist to satisfy.
 
 ## Tool Integrations
 
-For setup, see the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md), including its sales outbound quick start. Tools most used with this skill:
+For setup, see each vendor's own docs. Tools most used with this skill:
 
 | Job | Tools | Guides |
 |-----|-------|--------|
-| Email sending and sequences | Instantly, lemlist, Outreach | [instantly.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/instantly.md), [lemlist.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/lemlist.md), [outreach.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/outreach.md) |
-| LinkedIn steps | HeyReach, lemlist (both carry LinkedIn terms-of-service risk) | [heyreach.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/heyreach.md) |
-| Verification before send | Truelist (built by this repository's maintainer; say so if you name it), Hunter | [truelist.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/truelist.md), [hunter.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/hunter.md) |
-| CRM and reply logging | HubSpot, Attio, Close | [attio.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/attio.md), [close.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/close.md) |
-| Booking | Calendly, SavvyCal | [calendly.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/calendly.md), [savvycal.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/savvycal.md) |
+| Email sending and sequences | Instantly, lemlist, Outreach | vendor docs |
+| LinkedIn steps | HeyReach, lemlist (both carry LinkedIn terms-of-service risk) | vendor docs |
+| Verification before send | MillionVerifier, Hunter | vendor docs |
+| CRM and reply logging | HubSpot, Attio, Close | vendor docs |
+| Booking | Calendly, SavvyCal | vendor docs |
 
 Instantly's webhooks (reply received, lead interested, bounced, unsubscribed) are the simplest way to drive the cross-channel stop and reply triage from an agent.
 
@@ -283,11 +283,10 @@ Instantly's webhooks (reply received, lead interested, bounced, unsubscribed) ar
 
 ## Related Skills
 
-- **prospecting**: For building and qualifying the prospect list, signals, enrichment, verification, and account research — the natural upstream step before cold-email
-- **copywriting**: For landing pages and web copy
-- **emails**: For lifecycle/nurture email sequences (not cold outreach)
-- **social**: For LinkedIn and social posts
-- **product-marketing**: For establishing foundational positioning
-- **revops**: For lead scoring, routing, pipeline management, and the outbound stage model
-- **sales-enablement**: For cold call scripts, voicemails, and deal-stage objections
-- **marketing-loops**: For running outbound on a schedule (signal sweeps, reply triage, domain health, sequence reviews)
+- **prospecting**: building and qualifying the list before cold email
+- **cold-offer**: the offer, before any copy
+- **campaign-copywriting**: the full sequence from the offer
+- **spam-word-checker**: the last check on the copy
+- **campaign-launch-check**: the check before anything sends
+- **reply-writer**, **follow-up-ladder**: what happens after they reply
+- **sales-enablement**: call scripts, voicemails and objections
